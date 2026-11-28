@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yuru Camp Outdoors — Laid-Back Camp Travel Agency</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="travel.css">
+</head>
+<body>
+
+    <!-- 1. Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-success" href="#home">
+                <i class="bi bi-tree-fill me-2"></i>YuruCamp Trails
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#campNav" aria-controls="campNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="campNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tours">Tours</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. Hero Section -->
+    <header id="home" class="camp-hero d-flex align-items-center text-center text-white">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3">Slow Down by the Campfire</h1>
+            <p class="lead mb-4 mx-auto camp-hero-sub">
+                Peaceful lakeside campsites, crisp mountain mornings, and warm hotpot evenings inspired by laid-back outdoor adventures.
+            </p>
+            <a href="#destinations" class="btn btn-success btn-lg px-4 fw-semibold">Plan Your Getaway</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- 3. Destinations Section -->
+        <section id="destinations" class="py-5">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold">Scenic Camp Destinations</h2>
+                    <p class="text-muted">Quiet spots made for stargazing, morning coffee, and unhurried trails</p>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Destination 1 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="https://images.pexels.com/photos/2662116/pexels-photo-2662116.jpeg?auto=compress&cs=tinysrgb&w=800" class="card-img-top dest-img" alt="Lake Motosu Shore">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Lake Motosu Shore</h5>
+                                <p class="card-text text-muted flex-grow-1">
+                                    Crystal-clear water, gentle pine breezes, and panoramic mountain views ideal for first-time campers.
+                                </p>
+                                <a href="#tours" class="btn btn-outline-success mt-2">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Destination 2 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="https://images.pexels.com/photos/699558/pexels-photo-699558.jpeg?auto=compress&cs=tinysrgb&w=800" class="card-img-top dest-img" alt="Fumotoppara Meadows">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Fumotoppara Meadows</h5>
+                                <p class="card-text text-muted flex-grow-1">
+                                    Wide-open grasslands with sweeping horizon views, tent-friendly turf, and crisp evening air.
+                                </p>
+                                <a href="#tours" class="btn btn-outline-success mt-2">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Destination 3 -->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="https://naganotour.world-tours.jp/wp-content/uploads/2026/03/22367140_m-e1780464839245.jpg" class="card-img-top dest-img" alt="Nagano Pine Valley">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Nagano Pine Valley</h5>
+                                <p class="card-text text-muted flex-grow-1">
+                                    Quiet forest clearings, nearby hot springs, and cozy evenings with warm drinks and campfire snacks.
+                                </p>
+                                <a href="#tours" class="btn btn-outline-success mt-2">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Tours Section (Bootstrap Accordion) -->
+        <section id="tours" class="py-5 bg-light">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold">Guided Tour Packages</h2>
+                    <p class="text-muted">Flexible weekend itineraries for solo unwinders, friends, and families</p>
+                </div>
+
+                <div class="row justify-content-center">
+                    <div class="col-12 col-lg-9">
+                        <div class="accordion shadow-sm" id="toursAccordion">
+                            <!-- Tour 1 -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingOne">
+                                    <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                        Lakeside Hotpot Weekend (2 Days / 1 Night)
+                                    </button>
+                                </h2>
+                                <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#toursAccordion">
+                                    <div class="accordion-body">
+                                        <p class="text-muted mb-2">
+                                            Pitch your tent beside calm water, gather local ingredients, and enjoy a warm evening hotpot under the stars.
+                                        </p>
+                                        <a href="#contact" class="link-success fw-medium">View Details &rarr;</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tour 2 -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingTwo">
+                                    <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                        Solo Rider &amp; Quiet Ridge Escape (3 Days / 2 Nights)
+                                    </button>
+                                </h2>
+                                <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#toursAccordion">
+                                    <div class="accordion-body">
+                                        <p class="text-muted mb-2">
+                                            Designed for peaceful scenic rides, compact camp gear setups, and relaxing mornings with pour-over coffee.
+                                        </p>
+                                        <a href="#contact" class="link-success fw-medium">View Details &rarr;</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tour 3 -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingThree">
+                                    <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                        Forest Cabin &amp; Onsen Retreat (4 Days / 3 Nights)
+                                    </button>
+                                </h2>
+                                <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#toursAccordion">
+                                    <div class="accordion-body">
+                                        <p class="text-muted mb-2">
+                                            Combine gentle forest walks and outdoor cooking with soothing thermal baths and slow-paced evenings.
+                                        </p>
+                                        <a href="#contact" class="link-success fw-medium">View Details &rarr;</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Contact Form Section -->
+        <section id="contact" class="py-5">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-md-8 col-lg-6">
+                        <div class="text-center mb-4">
+                            <h2 class="fw-bold">Book Your Camp Trip</h2>
+                            <p class="text-muted">Tell us where you want to unwind and we will help plan your route</p>
+                        </div>
+
+                        <form class="p-4 border rounded bg-white shadow-sm">
+                            <div class="mb-3">
+                                <label for="campName" class="form-label fw-medium">Name</label>
+                                <input type="text" class="form-control" id="campName" placeholder="Your full name" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="campEmail" class="form-label fw-medium">Email</label>
+                                <input type="email" class="form-control" id="campEmail" placeholder="you@example.com" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="campDestination" class="form-label fw-medium">Destination of Interest</label>
+                                <select class="form-select" id="campDestination" required>
+                                    <option value="" selected disabled>Choose a destination...</option>
+                                    <option value="Lake Motosu Shore">Lake Motosu Shore</option>
+                                    <option value="Fumotoppara Meadows">Fumotoppara Meadows</option>
+                                    <option value="Nagano Pine Valley">Nagano Pine Valley</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="campMessage" class="form-label fw-medium">Message</label>
+                                <textarea class="form-control" id="campMessage" rows="4" placeholder="Preferred dates, gear needs, or questions..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-success w-100 fw-semibold">Request Itinerary</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 6. Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-3">
+            <p class="mb-0 small text-secondary">&copy; 2026 YuruCamp Trails Travel Agency. All rights reserved.</p>
+            <div class="d-flex gap-3 fs-5">
+                <a href="#" class="text-white" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="text-white" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                <a href="#" class="text-white" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

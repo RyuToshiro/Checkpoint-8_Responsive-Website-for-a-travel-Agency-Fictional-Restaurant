@@ -1,0 +1,18 @@
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+.camp-hero {
+    min-height: 65vh;
+    background: linear-gradient(rgba(20, 45, 36, 0.65), rgba(20, 45, 36, 0.65)),
+                url("https://images.pexels.com/photos/1687845/pexels-photo-1687845.jpeg?auto=compress&cs=tinysrgb&w=1400") center / cover no-repeat;
+}
+
+.camp-hero-sub {
+    max-width: 640px;
+}
+
+.dest-img {
+    height: 210px;
+    object-fit: cover;
+}
